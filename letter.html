@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>For You, My Love 💌</title>
+  <link rel="stylesheet" href="styles.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar">
+    <a class="logo" href="home.html">♡ Us</a>
+    <div class="nav-links">
+      <a href="home.html">Home</a><a href="letter.html">Letter</a><a href="reasons.html">Reasons</a>
+      <a href="memories.html">Memories</a><a href="journey.html">Our Journey</a><a href="surprise.html">Surprise</a>
+    </div>
+    <button id="musicBtn" class="music-btn">♪ Music</button>
+  </nav>
+  <div id="hearts"></div>
+  <section class="page paper-page">
+    <div class="section-heading">
+      <p class="eyebrow">A letter from my heart</p>
+      <h2>For You, On Your Birthday 💌</h2>
+    </div>
+    <div class="envelope-wrap"><button id="envelope" class="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter-paper"><span>My love,</span>
+          <p>Click to open your letter...</p>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+      </button></div>
+    <article id="letterContent" class="letter-content">
+      <p>Happy birthday, babe. ❤️</p>
+      <p>I hope you know how grateful I am to have you in my life. You have brought so much happiness, warmth, and
+        meaning into my days, and I feel incredibly lucky that I get to call you mine.</p>
+      <p>I love the way you make ordinary moments feel special, the way you care, the way you make me smile, and all the
+        little things you do that you probably don't even realize I notice.</p>
+      <p>Today, I hope you remember how loved and appreciated you are. I will always be cheering for you, supporting
+        you, and doing my best to make you as happy as you make me.</p>
+      <p>Happy birthday, baby. I love you so much. ❤️ Here's to another year of you, another year of beautiful memories,
+        and another year of us.</p>
+      <p class="signature">Forever yours,<br><strong>Your Love</strong> ♡</p>
+    </article>
+    <a href="reasons.html" class="btn secondary next-btn">Continue to the Reasons →</a>
+  </section>
+  <footer>Made with love, just for you. ♡</footer>
+  <audio id="bgMusic" loop preload="none">
+    <source src="music/birthday-song.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+  <script>startHearts(); setupMusic(); setupEnvelope();</script>
+</body>
+
+</html>

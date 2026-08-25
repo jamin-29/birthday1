@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Surprise 🎁</title>
+  <link rel="stylesheet" href="styles.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar">
+    <a class="logo" href="home.html">♡ Us</a>
+    <div class="nav-links">
+      <a href="home.html">Home</a><a href="letter.html">Letter</a><a href="reasons.html">Reasons</a>
+      <a href="memories.html">Memories</a><a href="journey.html">Our Journey</a><a href="surprise.html">Surprise</a>
+    </div>
+    <button id="musicBtn" class="music-btn">♪ Music</button>
+  </nav>
+  <div id="hearts"></div>
+  <section class="page surprise-page">
+    <div class="section-heading">
+      <p class="eyebrow">You made it to the end...</p>
+      <h2>Your Birthday Surprise 🎁</h2>
+    </div>
+    <button id="gift" class="gift"><span class="gift-lid"></span><span class="gift-box"></span><span
+        class="gift-ribbon vertical"></span><span class="gift-ribbon horizontal"></span><span
+        class="gift-bow"></span></button>
+    <p id="giftPrompt" class="muted">Tap the gift 🎁</p>
+    <div id="finalMessage" class="final-message">
+      <div class="final-heart">❤️</div>
+      <h2>My Wish For You</h2>
+      <p>May this new chapter of your life be filled with happiness, peace, laughter, success, and all the love you
+        deserve.</p>
+      <p>And if I'm lucky, I hope I get to be there beside you—celebrating your wins, holding your hand through the hard
+        days, making memories, and loving you a little more every day.</p>
+      <p class="big-love">Happy Birthday, Babe. ❤️</p><button id="confettiBtn" class="btn primary">Celebrate!
+        🎉</button>
+    </div>
+  </section>
+  <footer>Made with love, just for you. ♡</footer>
+  <audio id="bgMusic" loop preload="none">
+    <source src="music/birthday-song.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+  <script>startHearts(); setupMusic(); setupGift();</script>
+</body>
+
+</html>

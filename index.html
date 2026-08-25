@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Surprise For You ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="lock-page">
+<div id="hearts"></div>
+<main class="lock-card">
+  <div class="lock-icon">🔐</div>
+  <p class="eyebrow">A little surprise for you</p>
+  <h1>Only You Can Open This</h1>
+  <p class="muted">This little website was made especially for you. ❤️</p>
+  <div class="password-row">
+    <input id="passwordInput" type="password" placeholder="Enter our special password" autocomplete="off">
+    <button id="unlockBtn" class="btn primary">Unlock ❤️</button>
+  </div>
+  <p id="passwordError" class="error"></p>
+  <p class="hint">Hint: our special date 💕</p>
+</main>
+<script src="script.js"></script>
+<script>setupLock(); startHearts();</script>
+</body>
+</html>

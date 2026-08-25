@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Our Journey ⏳</title>
+  <link rel="stylesheet" href="styles.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar">
+    <a class="logo" href="home.html">♡ Us</a>
+    <div class="nav-links">
+      <a href="home.html">Home</a><a href="letter.html">Letter</a><a href="reasons.html">Reasons</a>
+      <a href="memories.html">Memories</a><a href="journey.html">Our Journey</a><a href="surprise.html">Surprise</a>
+    </div>
+    <button id="musicBtn" class="music-btn">♪ Music</button>
+  </nav>
+  <div id="hearts"></div>
+  <section class="page journey-page">
+    <div class="section-heading">
+      <p class="eyebrow">And counting...</p>
+      <h2>Time With My Favorite Person ⏳</h2>
+      <p class="muted">.</p>
+    </div>
+    <div class="counter">
+      <div class="counter-box"><strong id="months">0</strong><span>Months</span></div>
+      <div class="counter-box"><strong id="days">0</strong><span>Days</span></div>
+      <div class="counter-box"><strong id="hours">0</strong><span>Hours</span></div>
+      <div class="counter-box"><strong id="minutes">0</strong><span>Minutes</span></div>
+      <div class="counter-box"><strong id="seconds">0</strong><span>Seconds</span></div>
+    </div>
+    <div class="timeline">
+      <div><span>♡</span>
+        <h3>The Beginning</h3>
+        <p>The day our story started.</p>
+      </div>
+      <div><span>♡</span>
+        <h3>All The Memories</h3>
+        <p>Every laugh, every date, every little moment.</p>
+      </div>
+      <div><span>♡</span>
+        <h3>Right Now</h3>
+        <p>Still choosing each other, every day.</p>
+      </div>
+      <div><span>♡</span>
+        <h3>What's Next</h3>
+        <p>More adventures, more memories, more us.</p>
+      </div>
+    </div>
+    <a href="surprise.html" class="btn primary next-btn">One Last Surprise →</a>
+  </section>
+  <footer>Made with love, just for you. ♡</footer>
+  <audio id="bgMusic" loop preload="none">
+    <source src="music/birthday-song.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+  <script>startHearts(); setupMusic(); updateCounter(); setInterval(updateCounter, 1000);</script>
+</body>
+
+</html>
